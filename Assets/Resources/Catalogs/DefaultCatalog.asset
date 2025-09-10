@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1073432bd05363c49ac93a0edf0647cc, type: 3}
+  m_Name: DefaultCatalog
+  m_EditorClassIdentifier: 
+  polePrefab: {fileID: 3135969157549739697, guid: 79b03eb49c923d04cb610fc4ed4c8854, type: 3}
+  platformPrefab: {fileID: 8948852150585620332, guid: cabd2eac360059348b65346825cbc17b, type: 3}
+  connectorPrefab: {fileID: 120227220122821948, guid: 5acc3802d20fb02429323f39cefbc53b, type: 3}
